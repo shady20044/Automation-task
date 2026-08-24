@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<!--
+     LAB 13 (part 2) - The suite and the report
+
+     This file says WHAT runs, in WHAT order, and HOW MANY at a time.
+     Run it:  right-click testng.xml > Run      or      mvn test
+
+     A <test> block is a named group of classes. Real teams usually have a
+     small "smoke" block that runs on every build, and a bigger "regression"
+     block that runs before a release.
+-->
+<suite name="Workshop">
+<!--     Day 1 - raw Selenium + TestNG. Runs out of the box. -->
+    <test name="Day1-Selenium">
+        <classes>
+            <class name="Tests.LoginTest"/>
+<!--            <class name="labs.Lab1HelloBrowser"/>-->
+        </classes>
+    </test>
+
+
+    <test name="Day1-Selenium">
+        <classes>
+            <class name="Tests.ProductsTest"/>
+            <!--            <class name="labs.Lab1HelloBrowser"/>-->
+        </classes>
+    </test>
+
+
+    <!--    <test name="Run Smoke Tests">-->
+    <!--    &lt;!&ndash; Define which groups to run &ndash;&gt;-->
+    <!--    <groups>-->
+    <!--        <run>-->
+    <!--            <include name="Smoke" />-->
+    <!--            &lt;!&ndash; Exclude any groups if needed &ndash;&gt;-->
+    <!--            &lt;!&ndash; <exclude name="Regression" /> &ndash;&gt;-->
+    <!--        </run>-->
+    <!--    </groups>-->
+
+
+    <!--
+         LAB 13 - uncomment these once your SHAFT tests compile
+         (that is, after you enable shaft-engine in pom.xml in LAB 10).
+
+    <test name="Day2-SHAFT">
+        <classes>
+            <class name="shaft.Lab10FirstShaftTest"/>
+            <class name="shaft.ShaftLoginTest"/>
+            <class name="shaft.DataDrivenLoginTest"/>
+        </classes>
+    </test>
+    -->
+
+</suite>
+
+<!--
+     FINISHED EARLY?
+     Add  parallel="methods" thread-count="3"  to the <suite> tag above.
+
+         <suite name="Workshop" parallel="methods" thread-count="3">
+
+     Is it faster? Does anything break? Why might it?
+     (Hint: what does every test share? Look at the "driver" field.)
+-->

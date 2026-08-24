@@ -1,0 +1,25 @@
+# Compiled Class Files & Build Output
+target/
+*.class
+
+# Test Execution Output & Reports
+test-output/
+surefire-reports/
+temp-testng-customsuite.xml
+*.log
+
+# IntelliJ IDEA Project Files
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Eclipse Project Files
+.settings/
+.project
+.classpath
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
